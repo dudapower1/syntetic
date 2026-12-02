@@ -12,7 +12,8 @@
 <offers>
 <offer id="STANDART-001" available="true">
 <categoryId>1</categoryId>
-<price>3869</price>
+<price>3822</price>
+<sy_price_old>4563</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>28</stock_quantity>
 <state>new</state>
@@ -34,7 +35,8 @@
 </offer>
 <offer id="LESTNICA-001" available="true">
 <categoryId>1</categoryId>
-<price>4635</price>
+<price>4608</price>
+<sy_price_old>5500</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>33</stock_quantity>
 <state>new</state>
@@ -56,7 +58,8 @@
 </offer>
 <offer id="DOMIK-MINI-68" available="true">
 <categoryId>1</categoryId>
-<price>2250</price>
+<price>2074</price>
+<sy_price_old>2475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>35</stock_quantity>
 <state>new</state>
@@ -80,7 +83,8 @@
 </offer>
 <offer id="DOMIK-MINI-68-D" available="true">
 <categoryId>1</categoryId>
-<price>2520</price>
+<price>2357</price>
+<sy_price_old>2813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>5</stock_quantity>
 <state>new</state>
@@ -103,7 +107,8 @@
 </offer>
 <offer id="MEBEL-001" available="true">
 <categoryId>1</categoryId>
-<price>1691</price>
+<price>1624</price>
+<sy_price_old>1938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>70</stock_quantity>
 <state>new</state>
@@ -121,7 +126,8 @@
 </offer>
 <offer id="PARKING-001" available="true">
 <categoryId>2</categoryId>
-<price>3330</price>
+<price>3299</price>
+<sy_price_old>3938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -140,7 +146,8 @@
 </offer>
 <offer id="PARKING-001-2" available="true">
 <categoryId>2</categoryId>
-<price>3330</price>
+<price>3299</price>
+<sy_price_old>3938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -159,7 +166,8 @@
 </offer>
 <offer id="STANDART20-001" available="true">
 <categoryId>1</categoryId>
-<price>3285</price>
+<price>3121</price>
+<sy_price_old>3725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>25</stock_quantity>
 <state>new</state>
@@ -182,7 +190,8 @@
 </offer>
 <offer id="DOMIK-MINI-68-D-2" available="true">
 <categoryId>1</categoryId>
-<price>2520</price>
+<price>2357</price>
+<sy_price_old>2813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>14</stock_quantity>
 <state>new</state>
@@ -204,7 +213,8 @@
 </offer>
 <offer id="DOMIK-MINI-68-D-3" available="true">
 <categoryId>1</categoryId>
-<price>2520</price>
+<price>2357</price>
+<sy_price_old>2813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>17</stock_quantity>
 <state>new</state>
@@ -226,7 +236,8 @@
 </offer>
 <offer id="DOMIK-MINI-68-2" available="true">
 <categoryId>1</categoryId>
-<price>2250</price>
+<price>2074</price>
+<sy_price_old>2475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>35</stock_quantity>
 <state>new</state>
@@ -250,7 +261,8 @@
 </offer>
 <offer id="DOMIK-MINI-68-3" available="true">
 <categoryId>1</categoryId>
-<price>2250</price>
+<price>2074</price>
+<sy_price_old>2475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>35</stock_quantity>
 <state>new</state>
@@ -274,7 +286,8 @@
 </offer>
 <offer id="STANDART20-001-2" available="true">
 <categoryId>1</categoryId>
-<price>3285</price>
+<price>3121</price>
+<sy_price_old>3725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>25</stock_quantity>
 <state>new</state>
@@ -297,7 +310,8 @@
 </offer>
 <offer id="STANDART20-001-1" available="true">
 <categoryId>1</categoryId>
-<price>3285</price>
+<price>3121</price>
+<sy_price_old>3725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>25</stock_quantity>
 <state>new</state>
@@ -320,7 +334,8 @@
 </offer>
 <offer id="MEBEL-001-1" available="true">
 <categoryId>1</categoryId>
-<price>1691</price>
+<price>1624</price>
+<sy_price_old>1938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>70</stock_quantity>
 <state>new</state>
@@ -338,7 +353,8 @@
 </offer>
 <offer id="MEBEL-001-2" available="true">
 <categoryId>1</categoryId>
-<price>1691</price>
+<price>1624</price>
+<sy_price_old>1938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>70</stock_quantity>
 <state>new</state>
@@ -356,7 +372,8 @@
 </offer>
 <offer id="TEKSTIL-001" available="true">
 <categoryId>1</categoryId>
-<price>1125</price>
+<price>1100</price>
+<sy_price_old>1313</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>5</stock_quantity>
 <state>new</state>
@@ -379,7 +396,8 @@
 </offer>
 <offer id="LESTNICA-001-1" available="true">
 <categoryId>1</categoryId>
-<price>4635</price>
+<price>4608</price>
+<sy_price_old>5500</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>33</stock_quantity>
 <state>new</state>
@@ -400,7 +418,8 @@
 </offer>
 <offer id="LESTNICA-001-2" available="true">
 <categoryId>1</categoryId>
-<price>4635</price>
+<price>4608</price>
+<sy_price_old>5500</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>33</stock_quantity>
 <state>new</state>
@@ -422,7 +441,8 @@
 </offer>
 <offer id="STANDART-001-1x1" available="true">
 <categoryId>1</categoryId>
-<price>3869</price>
+<price>3822</price>
+<sy_price_old>4563</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>28</stock_quantity>
 <state>new</state>
@@ -444,7 +464,8 @@
 </offer>
 <offer id="STANDART-001-2x1" available="true">
 <categoryId>1</categoryId>
-<price>3869</price>
+<price>3822</price>
+<sy_price_old>4563</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>28</stock_quantity>
 <state>new</state>
@@ -466,7 +487,8 @@
 </offer>
 <offer id="STANDART20-004" available="true">
 <categoryId>1</categoryId>
-<price>4635</price>
+<price>4587</price>
+<sy_price_old>5475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -491,7 +513,8 @@
 </offer>
 <offer id="STANDART20-004-2" available="true">
 <categoryId>1</categoryId>
-<price>4635</price>
+<price>4587</price>
+<sy_price_old>5475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -516,7 +539,8 @@
 </offer>
 <offer id="STANDART20-004-1" available="true">
 <categoryId>1</categoryId>
-<price>4635</price>
+<price>4587</price>
+<sy_price_old>5475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -541,7 +565,8 @@
 </offer>
 <offer id="KROVATKA-001" available="true">
 <categoryId>1</categoryId>
-<price>1440</price>
+<price>1519</price>
+<sy_price_old>1813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -559,7 +584,8 @@
 </offer>
 <offer id="KROVATKA-001-1" available="true">
 <categoryId>1</categoryId>
-<price>1440</price>
+<price>1519</price>
+<sy_price_old>1813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -577,7 +603,8 @@
 </offer>
 <offer id="KROVATKA-001-2" available="true">
 <categoryId>1</categoryId>
-<price>1440</price>
+<price>1519</price>
+<sy_price_old>1813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -595,7 +622,8 @@
 </offer>
 <offer id="KROVATKA-001-3" available="true">
 <categoryId>1</categoryId>
-<price>1440</price>
+<price>1519</price>
+<sy_price_old>1813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -611,7 +639,8 @@
 </offer>
 <offer id="KROVATKA-001-4" available="true">
 <categoryId>1</categoryId>
-<price>1440</price>
+<price>1519</price>
+<sy_price_old>1813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>14</stock_quantity>
 <state>new</state>
@@ -627,7 +656,8 @@
 </offer>
 <offer id="STANDART20-005" available="true">
 <categoryId>1</categoryId>
-<price>6326</price>
+<price>6210</price>
+<sy_price_old>7413</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -654,7 +684,8 @@
 </offer>
 <offer id="STANDART20-005-1" available="true">
 <categoryId>1</categoryId>
-<price>6326</price>
+<price>6210</price>
+<sy_price_old>7413</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -681,7 +712,8 @@
 </offer>
 <offer id="STANDART20-005-2" available="true">
 <categoryId>1</categoryId>
-<price>6326</price>
+<price>6210</price>
+<sy_price_old>7413</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -708,7 +740,8 @@
 </offer>
 <offer id="LESTNICA-002" available="true">
 <categoryId>1</categoryId>
-<price>6326</price>
+<price>6231</price>
+<sy_price_old>7438</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -730,7 +763,8 @@
 </offer>
 <offer id="MEBEL-002" available="true">
 <categoryId>1</categoryId>
-<price>1215</price>
+<price>1236</price>
+<sy_price_old>1475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>23</stock_quantity>
 <state>new</state>
@@ -748,7 +782,8 @@
 </offer>
 <offer id="MEBEL-002-1" available="true">
 <categoryId>1</categoryId>
-<price>1215</price>
+<price>1236</price>
+<sy_price_old>1475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>23</stock_quantity>
 <state>new</state>
@@ -766,7 +801,8 @@
 </offer>
 <offer id="MEBEL-002-2" available="true">
 <categoryId>1</categoryId>
-<price>1215</price>
+<price>1236</price>
+<sy_price_old>1475</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>23</stock_quantity>
 <state>new</state>
@@ -784,7 +820,8 @@
 </offer>
 <offer id="STANDART-002" available="true">
 <categoryId>1</categoryId>
-<price>5560</price>
+<price>5446</price>
+<sy_price_old>6500</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -808,7 +845,8 @@
 </offer>
 <offer id="STANDART-002-1" available="true">
 <categoryId>1</categoryId>
-<price>5560</price>
+<price>5446</price>
+<sy_price_old>6500</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -832,7 +870,8 @@
 </offer>
 <offer id="STANDART-002-2" available="true">
 <categoryId>1</categoryId>
-<price>5560</price>
+<price>5446</price>
+<sy_price_old>6500</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -856,7 +895,8 @@
 </offer>
 <offer id="STANDART-003" available="true">
 <categoryId>1</categoryId>
-<price>6685</price>
+<price>6545</price>
+<sy_price_old>7813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -881,7 +921,8 @@
 </offer>
 <offer id="STANDART-003-1" available="true">
 <categoryId>1</categoryId>
-<price>6685</price>
+<price>6545</price>
+<sy_price_old>7813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -906,7 +947,8 @@
 </offer>
 <offer id="STANDART-003-2" available="true">
 <categoryId>1</categoryId>
-<price>6685</price>
+<price>6545</price>
+<sy_price_old>7813</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -933,7 +975,8 @@
 </offer>
 <offer id="LESTNICA-003" available="true">
 <categoryId>1</categoryId>
-<price>7451</price>
+<price>7330</price>
+<sy_price_old>8750</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -954,7 +997,8 @@
 </offer>
 <offer id="LESTNICA-003-1" available="true">
 <categoryId>1</categoryId>
-<price>7451</price>
+<price>7330</price>
+<sy_price_old>8750</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -975,7 +1019,8 @@
 </offer>
 <offer id="LESTNICA-003-2" available="true">
 <categoryId>1</categoryId>
-<price>7451</price>
+<price>7330</price>
+<sy_price_old>8750</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -997,7 +1042,8 @@
 </offer>
 <offer id="STANDART20-002" available="true">
 <categoryId>1</categoryId>
-<price>4976</price>
+<price>4744</price>
+<sy_price_old>5663</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1023,7 +1069,8 @@
 </offer>
 <offer id="STANDART20-002-1" available="true">
 <categoryId>1</categoryId>
-<price>4976</price>
+<price>4744</price>
+<sy_price_old>5663</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1049,7 +1096,8 @@
 </offer>
 <offer id="STANDART20-002-2" available="true">
 <categoryId>1</categoryId>
-<price>4976</price>
+<price>4744</price>
+<sy_price_old>5663</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1076,7 +1124,8 @@
 </offer>
 <offer id="STANDART20-003" available="true">
 <categoryId>1</categoryId>
-<price>6101</price>
+<price>5843</price>
+<sy_price_old>6975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1100,7 +1149,8 @@
 </offer>
 <offer id="STANDART20-003-1" available="true">
 <categoryId>1</categoryId>
-<price>6101</price>
+<price>5843</price>
+<sy_price_old>6975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1123,7 +1173,8 @@
 </offer>
 <offer id="STANDART20-003-2" available="true">
 <categoryId>1</categoryId>
-<price>6101</price>
+<price>5843</price>
+<sy_price_old>6975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1147,7 +1198,8 @@
 </offer>
 <offer id="STANDART20-006" available="true">
 <categoryId>1</categoryId>
-<price>7451</price>
+<price>7309</price>
+<sy_price_old>8725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1169,7 +1221,8 @@
 </offer>
 <offer id="STANDART20-006-1" available="true">
 <categoryId>1</categoryId>
-<price>7451</price>
+<price>7309</price>
+<sy_price_old>8725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1192,7 +1245,8 @@
 </offer>
 <offer id="STANDART20-006-2" available="true">
 <categoryId>1</categoryId>
-<price>7451</price>
+<price>7309</price>
+<sy_price_old>8725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1214,7 +1268,8 @@
 </offer>
 <offer id="PARKING-002" available="true">
 <categoryId>2</categoryId>
-<price>4680</price>
+<price>4346</price>
+<sy_price_old>5188</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1233,7 +1288,8 @@
 </offer>
 <offer id="PARKING-002-1" available="true">
 <categoryId>2</categoryId>
-<price>4680</price>
+<price>4346</price>
+<sy_price_old>5188</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1251,7 +1307,8 @@
 </offer>
 <offer id="PARKING-002-2" available="true">
 <categoryId>2</categoryId>
-<price>4680</price>
+<price>4346</price>
+<sy_price_old>5188</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1270,7 +1327,8 @@
 </offer>
 <offer id="PARKING-003" available="true">
 <categoryId>2</categoryId>
-<price>4950</price>
+<price>4765</price>
+<sy_price_old>5688</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1289,7 +1347,8 @@
 </offer>
 <offer id="PARKING-003-1" available="true">
 <categoryId>2</categoryId>
-<price>4950</price>
+<price>4765</price>
+<sy_price_old>5688</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1309,7 +1368,8 @@
 </offer>
 <offer id="PARKING-003-2" available="true">
 <categoryId>2</categoryId>
-<price>4950</price>
+<price>4765</price>
+<sy_price_old>5688</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1328,7 +1388,8 @@
 </offer>
 <offer id="PARKING-004" available="true">
 <categoryId>2</categoryId>
-<price>6300</price>
+<price>5812</price>
+<sy_price_old>6938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1348,7 +1409,8 @@
 </offer>
 <offer id="PARKING-004-1" available="true">
 <categoryId>2</categoryId>
-<price>6300</price>
+<price>5812</price>
+<sy_price_old>6938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1368,7 +1430,8 @@
 </offer>
 <offer id="PARKING-004-2" available="true">
 <categoryId>2</categoryId>
-<price>6300</price>
+<price>5812</price>
+<sy_price_old>6938</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1388,7 +1451,8 @@
 </offer>
 <offer id="STANDART20-007" available="true">
 <categoryId>1</categoryId>
-<price>4365</price>
+<price>4168</price>
+<sy_price_old>4975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -1412,7 +1476,8 @@
 </offer>
 <offer id="STANDART20-007-1" available="true">
 <categoryId>1</categoryId>
-<price>4365</price>
+<price>4168</price>
+<sy_price_old>4975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -1436,7 +1501,8 @@
 </offer>
 <offer id="STANDART20-007-2" available="true">
 <categoryId>1</categoryId>
-<price>4365</price>
+<price>4168</price>
+<sy_price_old>4975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -1460,7 +1526,8 @@
 </offer>
 <offer id="STANDART20-010" available="true">
 <categoryId>1</categoryId>
-<price>5715</price>
+<price>5634</price>
+<sy_price_old>6725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1483,7 +1550,8 @@
 </offer>
 <offer id="STANDART20-010-1" available="true">
 <categoryId>1</categoryId>
-<price>5715</price>
+<price>5634</price>
+<sy_price_old>6725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1506,7 +1574,8 @@
 </offer>
 <offer id="STANDART20-010-2" available="true">
 <categoryId>1</categoryId>
-<price>5715</price>
+<price>5634</price>
+<sy_price_old>6725</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1529,7 +1598,8 @@
 </offer>
 <offer id="STANDART20-011" available="true">
 <categoryId>1</categoryId>
-<price>7406</price>
+<price>7257</price>
+<sy_price_old>8663</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1551,7 +1621,8 @@
 </offer>
 <offer id="STANDART20-011-1" available="true">
 <categoryId>1</categoryId>
-<price>7406</price>
+<price>7257</price>
+<sy_price_old>8663</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1574,7 +1645,8 @@
 </offer>
 <offer id="STANDART20-011-2" available="true">
 <categoryId>1</categoryId>
-<price>7406</price>
+<price>7257</price>
+<sy_price_old>8663</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1596,7 +1668,8 @@
 </offer>
 <offer id="STANDART20-012" available="true">
 <categoryId>1</categoryId>
-<price>8531</price>
+<price>8357</price>
+<sy_price_old>9975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1619,7 +1692,8 @@
 </offer>
 <offer id="STANDART20-012-1" available="true">
 <categoryId>1</categoryId>
-<price>8531</price>
+<price>8357</price>
+<sy_price_old>9975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1641,7 +1715,8 @@
 </offer>
 <offer id="STANDART20-012-2" available="true">
 <categoryId>1</categoryId>
-<price>8531</price>
+<price>8357</price>
+<sy_price_old>9975</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1662,7 +1737,8 @@
 </offer>
 <offer id="TEKSTIL-002" available="true">
 <categoryId>1</categoryId>
-<price>899</price>
+<price>576</price>
+<sy_price_old>688</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>33</stock_quantity>
 <state>new</state>
@@ -1680,7 +1756,8 @@
 </offer>
 <offer id="STANDART20-008" available="true">
 <categoryId>1</categoryId>
-<price>6056</price>
+<price>5791</price>
+<sy_price_old>6913</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -1704,7 +1781,8 @@
 </offer>
 <offer id="STANDART20-008-1" available="true">
 <categoryId>1</categoryId>
-<price>6056</price>
+<price>5791</price>
+<sy_price_old>6913</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -1728,7 +1806,8 @@
 </offer>
 <offer id="STANDART20-008-2" available="true">
 <categoryId>1</categoryId>
-<price>6056</price>
+<price>5791</price>
+<sy_price_old>6913</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -1752,7 +1831,8 @@
 </offer>
 <offer id="STANDART20-009" available="true">
 <categoryId>1</categoryId>
-<price>7181</price>
+<price>6891</price>
+<sy_price_old>8225</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1775,7 +1855,8 @@
 </offer>
 <offer id="STANDART20-009-1" available="true">
 <categoryId>1</categoryId>
-<price>7181</price>
+<price>6891</price>
+<sy_price_old>8225</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1798,7 +1879,8 @@
 </offer>
 <offer id="STANDART20-009-2" available="true">
 <categoryId>1</categoryId>
-<price>7181</price>
+<price>6891</price>
+<sy_price_old>8225</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>15</stock_quantity>
 <state>new</state>
@@ -1821,7 +1903,8 @@
 </offer>
 <offer id="LESTNICA-002-1" available="true">
 <categoryId>1</categoryId>
-<price>6326</price>
+<price>6231</price>
+<sy_price_old>7438</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
@@ -1843,7 +1926,8 @@
 </offer>
 <offer id="LESTNICA-002-2" available="true">
 <categoryId>1</categoryId>
-<price>6326</price>
+<price>6231</price>
+<sy_price_old>7438</sy_price_old>
 <currencyId>UAH</currencyId>
 <stock_quantity>20</stock_quantity>
 <state>new</state>
