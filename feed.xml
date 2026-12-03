@@ -1946,6 +1946,236 @@
 <param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">850</param>
 <param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
 </offer>
+<offer id="YASCHICK-001" available="true">
+<categoryId>1</categoryId>
+<price>4922</price>
+<sy_price_old>5875</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>30</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Ляльковий будиночок з ящиком для ляльок типу Барбі 125 см з МДФ, будинок для ляльок типу LOL і Monster High з балконом і терасою, рожевий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-001</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001_4.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001_5.jpg</picture>
+<description_ua><![CDATA[<p>Великий рожевий ляльковий будиночок з МДФ для ігор з ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, тому дівчинка може облаштувати справжній ігровий будиночок для ляльок зі своїми історіями.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: ляльки типу Барбі та Лол вільно стоять і сидять у кімнатах.</li><li>Міцний МДФ 10 мм із емалевим покриттям без різкого запаху, задня стінка з ХДФ. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: рожевий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання.</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-78023">Рожевий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-001-1" available="true">
+<categoryId>1</categoryId>
+<price>4922</price>
+<sy_price_old>5875</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>30</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Дерев'яний ляльковий будиночок із шухлядою для ляльок типу Барбі 125 см, будинок для ляльок типу LOL і Monster High з балконом і терасою, бузковий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-001-1</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-1_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-1_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-1_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-1_4.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-1_5.jpg</picture>
+<description_ua><![CDATA[<p>Великий бузковий ляльковий будиночок з МДФ для ігор із ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, тож дівчинка зможе вигадувати власні історії та облаштовувати кожну кімнату по-своєму.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: ляльки типу Барбі та Лол зручно розміщуються в кожній кімнаті.</li><li>МДФ 10 мм із емалевим покриттям без різкого запаху та задня стінка з ХДФ роблять будиночок міцним. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: бузковий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання.</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-32072">Сиреневый</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-001-2" available="true">
+<categoryId>1</categoryId>
+<price>4922</price>
+<sy_price_old>5875</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>30</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Великий ляльковий будиночок зі шухлядою 125 см з МДФ для ляльок типу Барбі, будиночок для ляльок типу LOL з терасою і балконом, бежевий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-001-2</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-2_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-2_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-2_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-2_4.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-001-2_5.jpg</picture>
+<description_ua><![CDATA[<p>Великий бежевий ляльковий будиночок з МДФ для розваг з ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, а значить є де розмістити ляльок, меблі та розіграти цілу історію.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: є вільне місце, щоб поставити або посадити ляльку типу Барбі чи Лол.</li><li>Конструкція з МДФ 10 мм, емалеве покриття без різкого запаху, задня стінка з ХДФ — усе для міцності й безпеки. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: бежевий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання.</p><p>Цю модель виконано в кольорі: бежевий.</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-22350">Бежевий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-002" available="true">
+<categoryId>1</categoryId>
+<price>6545</price>
+<sy_price_old>7813</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>20</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Будинок для ляльки типу Барбі з висувною шухлядою для іграшок і меблями, дерев'яний будиночок до 30 см, 125 см, рожевий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-002</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002_4.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002_5.jpg</picture>
+<description_ua><![CDATA[<p>Великий рожевий ляльковий будиночок з МДФ для ігор з ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, тому дівчинка може облаштувати справжній ігровий будиночок для ляльок зі своїми історіями.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: ляльки типу Барбі та Лол вільно стоять і сидять у кімнатах.</li><li>Міцний МДФ 10 мм із емалевим покриттям без різкого запаху, задня стінка з ХДФ. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: рожевий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання, комплект меблів із 13 предметів (диван, ліжка, камін, крісла, стіл, телевізор, дзеркала, торшер).</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-78023">Рожевий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-002-1" available="true">
+<categoryId>1</categoryId>
+<price>6545</price>
+<sy_price_old>7813</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>20</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Ляльковий будиночок з МДФ для ляльок типу Барбі та Лол з шухлядою та набором меблів 13 одиниць, 125 см, бузковий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-002-1</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-1_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-1_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-1_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-1_4.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-1_5.jpg</picture>
+<description_ua><![CDATA[<p>Великий бузковий ляльковий будиночок з МДФ для ігор із ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, тож дівчинка зможе вигадувати власні історії та облаштовувати кожну кімнату по-своєму.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: ляльки типу Барбі та Лол зручно розміщуються в кожній кімнаті.</li><li>МДФ 10 мм із емалевим покриттям без різкого запаху та задня стінка з ХДФ роблять будиночок міцним. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: бузковий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання, комплект меблів із 13 предметів (диван, ліжка, камін, крісла, стіл, телевізор, дзеркала, торшер).</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-78024">Фіолетовий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-002-2" available="true">
+<categoryId>1</categoryId>
+<price>6545</price>
+<sy_price_old>7813</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>20</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Ігровий будиночок для ляльок типу Barbie з шухлядою знизу та комплектом меблів, висота 125 см, бежевий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-002-2</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-2_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-2_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-2_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-002-2_4.jpg</picture>
+<description_ua><![CDATA[<p>Великий бежевий ляльковий будиночок з МДФ для розваг з ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, а значить є де розмістити ляльок, меблі та розіграти цілу історію.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: є вільне місце, щоб поставити або посадити ляльку типу Барбі чи Лол.</li><li>Конструкція з МДФ 10 мм, емалеве покриття без різкого запаху, задня стінка з ХДФ — усе для міцності й безпеки. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: бежевий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання, комплект меблів із 13 предметів (диван, ліжка, камін, крісла, стіл, телевізор, дзеркала, торшер).</p><p>Цю модель виконано в кольорі: бежевий.</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-22350">Бежевий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-003" available="true">
+<categoryId>1</categoryId>
+<price>7644</price>
+<sy_price_old>9125</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>20</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Ляльковий будинок для ляльок типу Барбі з шухлядою, меблями та текстилем, будиночок до 30 см, 125 см, рожевий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-003</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003_4.jpg</picture>
+<description_ua><![CDATA[<p>Великий рожевий ляльковий будиночок з МДФ для ігор з ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, тому дівчинка може облаштувати справжній ігровий будиночок для ляльок зі своїми історіями.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: ляльки типу Барбі та Лол вільно стоять і сидять у кімнатах.</li><li>Міцний МДФ 10 мм із емалевим покриттям без різкого запаху, задня стінка з ХДФ. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: рожевий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання, комплект меблів із 13 предметів (диван, ліжка, камін, крісла, стіл, телевізор, дзеркала, торшер), комплект текстилю для будиночка та меблів (постіль, штори та інший декор).</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-78023">Рожевий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-003-1" available="true">
+<categoryId>1</categoryId>
+<price>7644</price>
+<sy_price_old>9125</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>20</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Будиночок для ляльки типу Барбі дерев'яний, комплект із висувною шухлядою, меблями й текстилем, 125 см, бузковий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-003-1</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-1_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-1_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-1_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-1_4.jpg</picture>
+<description_ua><![CDATA[<p>Великий бузковий ляльковий будиночок з МДФ для ігор із ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, тож дівчинка зможе вигадувати власні історії та облаштовувати кожну кімнату по-своєму.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: ляльки типу Барбі та Лол зручно розміщуються в кожній кімнаті.</li><li>МДФ 10 мм із емалевим покриттям без різкого запаху та задня стінка з ХДФ роблять будиночок міцним. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: бузковий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання, комплект меблів із 13 предметів (диван, ліжка, камін, крісла, стіл, телевізор, дзеркала, торшер), комплект текстилю для будиночка та меблів (постіль, штори та інший декор).</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-78024">Фіолетовий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
+<offer id="YASCHICK-003-2" available="true">
+<categoryId>1</categoryId>
+<price>7644</price>
+<sy_price_old>9125</sy_price_old>
+<currencyId>UAH</currencyId>
+<stock_quantity>20</stock_quantity>
+<state>new</state>
+<sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
+<name>Ігровий будиночок із шухлядою для ляльок типу Barbie та Лол, меблі 13 предметів і текстиль у комплекті, 125 см, бежевий</name>
+<vendor>BarbieSize</vendor>
+<vendorCode>YASCHICK-003-2</vendorCode>
+<sy_type>PTD-02715</sy_type>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-2_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-2_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-2_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/YASCHICK-003-2_4.jpg</picture>
+<description_ua><![CDATA[<p>Великий бежевий ляльковий будиночок з МДФ для розваг з ляльками типу Барбі, LOL OMG, Monster High та іншими ляльками до 30 см. Дерев'яний будинок для ляльок має 5 кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу, а значить є де розмістити ляльок, меблі та розіграти цілу історію.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Висота будиночка 125 см і висота кімнат 30 см: є вільне місце, щоб поставити або посадити ляльку типу Барбі чи Лол.</li><li>Конструкція з МДФ 10 мм, емалеве покриття без різкого запаху, задня стінка з ХДФ — усе для міцності й безпеки. Будиночок стійкий, його вага 24 кг.</li><li>Ручна робота, розбірна конструкція на шурупах: збирається за інструкцією однією хрестовою викруткою, без клею.</li></ul><p>Характеристики:<br>Висота 125 см, ширина 100 см, глибина 30 см. П'ять кімнат, два виходи на терасу, балкончик, дверцята та висувний ящик знизу. Матеріал: МДФ 10 мм, ХДФ. Колір: бежевий. Вага 24 кг. Підходить для ляльок типу Барбі, LOL OMG, Monster High до 30 см.</p><p>У комплекті: пофарбовані деталі будиночка, задня стінка, шурупи та інструкція зі збирання, комплект меблів із 13 предметів (диван, ліжка, камін, крісла, стіл, телевізор, дзеркала, торшер), комплект текстилю для будиночка та меблів (постіль, штори та інший декор).</p><p>Цю модель виконано в кольорі: бежевий.</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
+<param name="Тип" sy_attr_code="AND-00027" sy_value_code="VLD-6155687">Ляльковий будинок</param>
+<param name="Матеріал" sy_attr_code="AND-03161" sy_value_code="VLD-29779">МДФ</param>
+<param name="Колір товару" sy_attr_code="AND-00009" sy_value_code="VLD-22350">Бежевий</param>
+<param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Висота" sy_attr_code="AND-00015" sy_unit_code="AUD-00004">1250</param>
+<param name="Ширина" sy_attr_code="AND-00013" sy_unit_code="AUD-00004">1000</param>
+<param name="Глибина" sy_attr_code="AND-00014" sy_unit_code="AUD-00004">300</param>
+</offer>
 </offers>
 </shop>
 </yml_catalog>
