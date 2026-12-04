@@ -143,6 +143,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-4902841">Сірий</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 80 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-001-2" available="true">
 <categoryId>2</categoryId>
@@ -163,6 +164,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-3626798">Блакитний</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 80 см (Ш × Г × В)</param>
 </offer>
 <offer id="STANDART20-001" available="true">
 <categoryId>1</categoryId>
@@ -582,12 +584,12 @@
 <picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/KROVATKA-001_5.jpg</picture>
 <description_ua><![CDATA[<p>Ліжечко-гойдалка для ляльки типу Baby Born, колиска на полозах, біло-рожеве</p><p>Лялькове ліжечко-гойдалка з МДФ для пупсів і ляльок типу Baby Born, біло-рожеве. Колиску на вигнутих полозах можна погойдувати, коли дитина вкладає ляльку спати, тому гра в маму та донечку стає ще цікавішою.</p><p>Ми самі виготовляємо цю продукцію в Україні.</p><p>Чим особливий товар:</p><ul><li>Колиска на полозах: ліжечко м'яко гойдається, а бортики розходяться догори.</li><li>Міцний корпус із МДФ 10 мм і дно з ХДФ, вага ліжечка 2,5 кг.</li><li>Збірка на шурупах за інструкцією, потрібна лише хрестова викрутка.</li></ul><p>Характеристики:<br>Розміри (Д × Ш × В) 49 × 36 × 36 см. Спальне місце по дну 47 × 20 см. Матеріал: корпус МДФ 10 мм, дно ХДФ. Колір: біло-рожеве. Вага 2,5 кг. Для ляльок і пупсів Baby Born та схожих розмірів, звірте розмір своєї ляльки.</p><p>У комплекті: деталі ліжечка та дно, шурупи, кріплення та інструкція зі збирання.</p><p>Це чудовий подарунок для дитини на день народження, Новий рік, День святого Миколая, 8 Березня чи інше свято. Такий сюрприз подарує дитині щирі емоції та радість.</p>]]></description_ua>
 </offer>
-<offer id="KROVATKA-001-1" available="true">
+<offer id="KROVATKA-001-1" available="false">
 <categoryId>1</categoryId>
 <price>1519</price>
 <sy_price_old>1813</sy_price_old>
 <currencyId>UAH</currencyId>
-<stock_quantity>15</stock_quantity>
+<stock_quantity>0</stock_quantity>
 <state>new</state>
 <sy_delivery_policy>e050fa83e9204e44866ad9804b4722bd</sy_delivery_policy>
 <name>Колиска для пупса типу Бебі Борн, іграшкове ліжечко BarbieSize, рожева з білими сердечками</name>
@@ -1285,6 +1287,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-3626798">Блакитний</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 105 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-002-1" available="true">
 <categoryId>2</categoryId>
@@ -1304,6 +1307,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-4902841">Сірий</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 105 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-002-2" available="true">
 <categoryId>2</categoryId>
@@ -1324,6 +1328,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-3611879">Коричневий</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 105 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-003" available="true">
 <categoryId>2</categoryId>
@@ -1344,6 +1349,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-4902841">Сірий</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 105 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-003-1" available="true">
 <categoryId>2</categoryId>
@@ -1365,6 +1371,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-3626798">Блакитний</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 105 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-003-2" available="true">
 <categoryId>2</categoryId>
@@ -1385,6 +1392,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-3611879">Коричневий</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 105 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-004" available="true">
 <categoryId>2</categoryId>
@@ -1406,6 +1414,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-4902841">Сірий</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 131 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-004-1" available="true">
 <categoryId>2</categoryId>
@@ -1427,6 +1436,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-3626798">Блакитний</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 131 см (Ш × Г × В)</param>
 </offer>
 <offer id="PARKING-004-2" available="true">
 <categoryId>2</categoryId>
@@ -1448,6 +1458,7 @@
 <param name="Матеріал" sy_attr_code="AND-527316" sy_value_code="VLD-4902802">Дерево</param>
 <param name="Колір" sy_attr_code="AND-527317" sy_value_code="VLD-3611879">Коричневий</param>
 <param name="Країна виробництва" sy_attr_code="AND-00084" sy_value_code="VLD-24398">Україна</param>
+<param name="Розміри" sy_attr_code="AND-00087">64 × 24 × 131 см (Ш × Г × В)</param>
 </offer>
 <offer id="STANDART20-007" available="true">
 <categoryId>1</categoryId>
