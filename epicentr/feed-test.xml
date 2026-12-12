@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-12-12 12:00">
+<offers>
+<offer id="STANDART20-001" available="true">
+<price>3470</price>
+<availability>in_stock</availability>
+<category code="783">Аксесуари для ляльок і пупсів</category>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/STANDART20-001_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/STANDART20-001_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/STANDART20-001_3.jpg</picture>
+<name lang="ua">Будиночок ляльковий для Барбі дерев'яний 87 см з балконом і терасою Білий/Рожевий (STANDART20-001)</name>
+<description lang="ua"><![CDATA[<p>Триповерховий ляльковий будиночок з МДФ для ігор з ляльками Барбі та іншими ляльками заввишки до 28 см. Висота будиночка 87 см, ширина 72 см, глибина 24 см, висота кожної кімнати 28 см, тому лялька вільно стоїть і сидить.</p><p><b>Особливості:</b></p><ul><li>5 кімнат на трьох поверхах;</li><li>балкон і тераса;</li><li>шафка з дверцятами;</li><li>задня стінка з ХДФ.</li></ul><p>Деталі з МДФ товщиною 10 мм вкриті емаллю, тому будиночок міцний і стійкий, його вага 11 кг. Виготовлено в Україні вручну. Будиночок розбірний: збирається на шурупах приблизно за 30 хвилин однією хрестовою викруткою, клей не потрібен.</p><p><b>Комплектація:</b> пофарбовані деталі будиночка, задня стінка, шурупи, ілюстрована інструкція зі збирання. Меблі та текстиль у комплект не входять.</p>]]></description>
+<attribute_set code="783">Аксесуари для ляльок і пупсів</attribute_set>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="2481" name="Матеріал" valuecode="faqdxr6u">МДФ</param>
+<param paramcode="78" name="Колір виробника" valuecode="2ziwnaazisnixt9y">білий із рожевим</param>
+<param paramcode="11945" name="Вид" valuecode="cac72a296e6a6dd78d02e8443810bd08">будиночки</param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Пофарбовані деталі будиночка, задня стінка, шурупи, ілюстрована інструкція зі збирання. Меблі та текстиль у комплект не входять.]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[260]]></param>
+<param paramcode="height" name="Висота"><![CDATA[100]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[880]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[12000]]></param>
+</offer>
+<offer id="MEBEL-001" available="true">
+<price>1830</price>
+<availability>in_stock</availability>
+<category code="783">Аксесуари для ляльок і пупсів</category>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/MEBEL-001_1.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/MEBEL-001_2.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/MEBEL-001_3.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/MEBEL-001_4.jpg</picture>
+<picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/MEBEL-001_5.jpg</picture>
+<name lang="ua">Меблі для лялькового будиночка Барбі набір 13 предметів Рожевий (MEBEL-001)</name>
+<description lang="ua"><![CDATA[<p>Набір меблів із 13 предметів для лялькового будиночка. Універсальний комплект підходить для ляльок Барбі та інших ляльок, більших і менших, а також до наших моделей будиночків.</p><p><b>Що в наборі:</b></p><ul><li>диван, 1 шт.;</li><li>велике одномісне ліжко, 1 шт.;</li><li>двоярусне ліжко, 1 шт.;</li><li>камін, 1 шт.;</li><li>підлогові дзеркала, 2 шт.;</li><li>підлоговий торшер, 1 шт.;</li><li>крісла, 4 шт.;</li><li>стіл, 1 шт.;</li><li>телевізор, 1 шт.</li></ul><p>Меблі виготовлені в Україні з МДФ товщиною 10 мм та ХДФ і надходять зібраними. Будиночок і ляльки в набір не входять. У найменші будиночки поміститься не весь комплект.</p>]]></description>
+<attribute_set code="783">Аксесуари для ляльок і пупсів</attribute_set>
+<param paramcode="measure" name="Міра виміру" valuecode="measure_pcs">шт.</param>
+<param paramcode="ratio" name="Мінімальна кратність товару"><![CDATA[1]]></param>
+<param paramcode="country_of_origin" name="Країна-виробник" valuecode="ukr">Україна</param>
+<param paramcode="brand" name="Бренд" valuecode="827b4a70220f11ea918e001e67ecc97b">Інше</param>
+<param paramcode="2481" name="Матеріал" valuecode="faqdxr6u">МДФ</param>
+<param paramcode="78" name="Колір виробника" valuecode="nlmlmqnr">рожевий</param>
+<param paramcode="11945" name="Вид" valuecode="fc5992db67ed35d9adb53273c94f1a87">меблі</param>
+<param lang="ua" paramcode="767" name="Комплектація"><![CDATA[Диван, велике одномісне ліжко, двоярусне ліжко, камін, 2 підлогові дзеркала, підлоговий торшер, 4 крісла, стіл, телевізор.]]></param>
+<param paramcode="width" name="Ширина"><![CDATA[240]]></param>
+<param paramcode="height" name="Висота"><![CDATA[200]]></param>
+<param paramcode="length" name="Глибина"><![CDATA[400]]></param>
+<param paramcode="weight" name="Вага"><![CDATA[4000]]></param>
+</offer>
+</offers>
+</yml_catalog>
