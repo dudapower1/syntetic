@@ -3,6 +3,7 @@
 <offers>
 <offer id="STANDART20-001" available="true">
 <price>3470</price>
+<price_old>4000</price_old>
 <availability>in_stock</availability>
 <category code="783">Аксесуари для ляльок і пупсів</category>
 <picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/STANDART20-001_1.jpg</picture>
@@ -26,6 +27,7 @@
 </offer>
 <offer id="MEBEL-001" available="true">
 <price>1830</price>
+<price_old>2110</price_old>
 <availability>in_stock</availability>
 <category code="783">Аксесуари для ляльок і пупсів</category>
 <picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/MEBEL-001_1.jpg</picture>
@@ -51,6 +53,7 @@
 </offer>
 <offer id="STANDART20-001-2" available="true">
 <price>3510</price>
+<price_old>4040</price_old>
 <availability>in_stock</availability>
 <category code="783">Аксесуари для ляльок і пупсів</category>
 <picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/STANDART20-001-2_1.jpg</picture>
@@ -74,6 +77,7 @@
 </offer>
 <offer id="STANDART20-002-2" available="true">
 <price>5270</price>
+<price_old>6070</price_old>
 <availability>in_stock</availability>
 <category code="783">Аксесуари для ляльок і пупсів</category>
 <picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/STANDART20-002-2_1.jpg</picture>
@@ -101,6 +105,7 @@
 </offer>
 <offer id="MEBEL-002" available="true">
 <price>1390</price>
+<price_old>1600</price_old>
 <availability>in_stock</availability>
 <category code="783">Аксесуари для ляльок і пупсів</category>
 <picture>https://raw.githubusercontent.com/dudapower1/syntetic/main/photos/MEBEL-002_1.jpg</picture>
